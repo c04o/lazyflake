@@ -14,7 +14,6 @@ const DefaultTemplate = `{
   };
 
   outputs = { self, nixpkgs, ... }: {
-    # Add outputs here
   };
 }
 `
