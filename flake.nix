@@ -32,7 +32,8 @@
         src = ./.;
 
         # hash of downloaded dependencies
-        vendorHash = pkgs.lib.fakeHash;
+        # `nix build` to update
+        vendorHash = "sha256-5zhubZn7cTbj4tY8FH1dCmBvlSgYe0Lt1Ha81heDr44=";
       };
     });
 
