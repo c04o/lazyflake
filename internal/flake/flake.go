@@ -30,3 +30,8 @@ func Exists() (bool, error) {
 	}
 	return false, err
 }
+
+// CreateDefault writes the boilerplate `flake.nix` to disk
+func CreateDefault() error {
+	return os.WriteFile("flake.nix", []byte(DefaultTemplate), 0644)
+}
