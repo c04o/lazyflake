@@ -1,0 +1,8 @@
+# force linux-like (lf) line endings
+# flakes *may* break with windows (crlf) endings
+* text=auto eol=lf
+
+# declare evil binary files so git doesn't try to merge them
+*.png binary
+*.jpg binary
+*.ico binary
