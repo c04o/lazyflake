@@ -1,0 +1,26 @@
+# go
+bin/
+*.exe
+*.exe~
+*.out
+*.test
+*.prof
+
+# nix's `vendorHash` to get dependencies
+vendor/
+
+# nix
+result
+result-*
+
+# local caches
+.direnv/
+.envrc.cache
+
+# editor/os
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
