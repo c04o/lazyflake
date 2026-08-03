@@ -18,3 +18,16 @@ const DefaultTemplate = `{
   };
 }
 `
+
+// checks if `flake.nix` is present in the current working directory
+func Exists() (bool, error) {
+	_, err := os.Stat("flake.nix")
+	// if found, true
+	if err == nil {
+		return true, nil
+	}
+	if errors.Is(err, os.ErrNotExist) {
+		return false, nil
+	}
+	return false, err
+}
